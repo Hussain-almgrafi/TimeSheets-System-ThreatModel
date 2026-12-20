@@ -1,6 +1,5 @@
-# Udacity Security Engineer Nanodegree - Project 1
 
-## TimeSheets Threat Model
+## TimeSheets Threat Model project
 
 This repository contains my first project for the **Udacity Security Engineer Nanodegree Program**. The project evaluates the security posture of a custom employee timesheet application after it was exposed to the internet and experienced unauthorized logins.
 
